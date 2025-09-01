@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "88947848360",
+    "project_id": "tripplannerapp-9e8b8",
+    "storage_bucket": "tripplannerapp-9e8b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88947848360:android:26cc5ec69b483fb2a53e9d",
+        "android_client_info": {
+          "package_name": "com.example.tripplanner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "88947848360-542m35o0tkcup2ev55nq3fmpbh7tgvrm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tripplanner",
+            "certificate_hash": "865daf9a4c2e9728976bfef309ecf867e8cdc43a"
+          }
+        },
+        {
+          "client_id": "88947848360-10kccrjv9pd769qhs45v837j3d17gic1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjH3-A6UTh6JhLQYCbLZozIhN_cjCvl9I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "88947848360-10kccrjv9pd769qhs45v837j3d17gic1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

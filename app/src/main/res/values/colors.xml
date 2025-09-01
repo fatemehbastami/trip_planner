@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="primary">#00695C</color> <!-- Teal -->
+    <color name="primary_variant">#003D33</color> <!-- Darker teal -->
+    <color name="secondary">#26A69A</color> <!-- Light teal -->
+    <color name="secondary_variant">#00766C</color> <!-- Darker light teal -->
+    <color name="accent">#FFCA28</color> <!-- Amber for highlights -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#212121</color>
+    <color name="background_gradient_start">#E0F7FA</color> <!-- Light cyan -->
+    <color name="background_gradient_end">#B2DFDB</color> <!-- Light teal -->
+</resources>

@@ -1,0 +1,50 @@
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.TripPlanner" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/primary</item>
+        <!-- Customize typography -->
+        <item name="android:textAppearanceLarge">@style/TextAppearance.TripPlanner.HeadlineMedium</item>
+        <item name="android:textAppearanceMedium">@style/TextAppearance.TripPlanner.BodyLarge</item>
+        <item name="android:textAppearanceSmall">@style/TextAppearance.TripPlanner.BodyMedium</item>
+        <!-- FAB style -->
+        <item name="floatingActionButtonStyle">@style/Widget.TripPlanner.FloatingActionButton</item>z
+    </style>
+
+    <!-- Typography styles -->
+    <style name="TextAppearance.TripPlanner.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="TextAppearance.TripPlanner.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="TextAppearance.TripPlanner.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <!-- Custom FAB style -->
+    <style name="Widget.TripPlanner.FloatingActionButton" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/secondary</item>
+        <item name="tint">@color/white</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.TripPlanner.FAB</item>
+    </style>
+
+    <!-- FAB shape -->
+    <style name="ShapeAppearance.TripPlanner.FAB" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
